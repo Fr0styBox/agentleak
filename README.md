@@ -142,6 +142,7 @@ Exit status: `0` nothing found or everything redacted, `1` secrets are still on 
 | Codex | `~/.codex/sessions`, `archived_sessions`, `history.jsonl`, `log`, and the chat database (`thread_history_*.sqlite`) |
 | Copilot CLI | `~/.copilot/session-state`, `history-session-state`, `logs` |
 | Gemini CLI | `~/.gemini/tmp` |
+| Qwen Code | `~/.qwen/projects`, `~/.qwen/tmp`, `~/.qwen/debug` |
 | Grok CLI | `~/.grok/sessions`, `~/.grok/logs` |
 | Goose | `~/.local/share/goose/sessions`, `~/.config/goose/history.txt`, `~/.local/state/goose/history.txt`, `~/.local/state/goose/logs`, and the chat database (`sessions.db`) |
 | Cline / Roo | `~/.cline/data/tasks` |
